@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Prueba_WordPress</title>
+	<atom:link href="http://localhost:8080/feed/" rel="self" type="application/rss+xml" />
+	<link>http://localhost:8080</link>
+	<description>Mi primera página en WordPress</description>
+	<lastBuildDate>Tue, 03 Nov 2026 15:00:00 +0000</lastBuildDate>
+	<language>es</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.1.2</generator>
+	<item>
+		<title>Hackathon de ciberseguridad</title>
+		<link>http://localhost:8080/hackathon-ciberseguridad/</link>
+					<comments>http://localhost:8080/hackathon-ciberseguridad/#respond</comments>
+		
+		<dc:creator><![CDATA[Profe de Redes]]></dc:creator>
+		<pubDate>Tue, 03 Nov 2026 15:00:00 +0000</pubDate>
+				<category><![CDATA[Eventos]]></category>
+		<category><![CDATA[Redes]]></category>
+		<guid isPermaLink="false">http://ciclo-asir.ejemplo/?p=106</guid>
+
+					<description><![CDATA[Abrimos inscripciones para el hackathon de ciberseguridad entre centros de la Comunitat Valenciana. Equipos de tres personas, con retos de redes, sistemas y aplicaciones web.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Abrimos inscripciones para el hackathon de ciberseguridad entre centros de la Comunitat Valenciana.</p>
+
+
+
+<p class="wp-block-paragraph">Equipos de tres personas, con retos de redes, sistemas y aplicaciones web.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>http://localhost:8080/hackathon-ciberseguridad/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Empresas colaboradoras para la formación en empresa</title>
+		<link>http://localhost:8080/empresas-fct-2027/</link>
+					<comments>http://localhost:8080/empresas-fct-2027/#respond</comments>
+		
+		<dc:creator><![CDATA[Coordinación web]]></dc:creator>
+		<pubDate>Tue, 27 Oct 2026 12:00:00 +0000</pubDate>
+				<category><![CDATA[Noticias]]></category>
+		<category><![CDATA[FCT]]></category>
+		<guid isPermaLink="false">http://ciclo-asir.ejemplo/?p=105</guid>
+
+					<description><![CDATA[Publicamos la lista provisional de empresas que acogerán alumnado de segundo curso durante el periodo de formación en empresa. Las entrevistas empezarán en febrero.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Publicamos la lista provisional de empresas que acogerán alumnado de segundo curso durante el periodo de formación en empresa.</p>
+
+
+
+<p class="wp-block-paragraph">Las entrevistas empezarán en febrero.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>http://localhost:8080/empresas-fct-2027/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Tutorial 2</title>
+		<link>http://localhost:8080/tutorial-2/</link>
+					<comments>http://localhost:8080/tutorial-2/#respond</comments>
+		
+		<dc:creator><![CDATA[Victor]]></dc:creator>
+		<pubDate>Tue, 20 Oct 2026 14:03:28 +0000</pubDate>
+				<category><![CDATA[Tutoriales]]></category>
+		<guid isPermaLink="false">http://localhost:8080/?p=20</guid>
+
+					<description><![CDATA[Aquí están los pasos del tutorial 2.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Aquí están los pasos del tutorial 2. </p>
+]]></content:encoded>
+					
+					<wfw:commentRss>http://localhost:8080/tutorial-2/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Tutorial 1</title>
+		<link>http://localhost:8080/tutorial-1/</link>
+					<comments>http://localhost:8080/tutorial-1/#respond</comments>
+		
+		<dc:creator><![CDATA[Victor]]></dc:creator>
+		<pubDate>Tue, 20 Oct 2026 14:03:01 +0000</pubDate>
+				<category><![CDATA[Tutoriales]]></category>
+		<guid isPermaLink="false">http://localhost:8080/?p=18</guid>
+
+					<description><![CDATA[Aquí está la información del tutorial 1.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Aquí está la información del tutorial 1. </p>
+]]></content:encoded>
+					
+					<wfw:commentRss>http://localhost:8080/tutorial-1/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Práctica: el stack de WordPress en contenedores</title>
+		<link>http://localhost:8080/practica-stack-docker/</link>
+					<comments>http://localhost:8080/practica-stack-docker/#respond</comments>
+		
+		<dc:creator><![CDATA[Profe de Sistemas]]></dc:creator>
+		<pubDate>Tue, 20 Oct 2026 10:00:00 +0000</pubDate>
+				<category><![CDATA[Prácticas]]></category>
+		<category><![CDATA[Docker]]></category>
+		<guid isPermaLink="false">http://ciclo-asir.ejemplo/?p=104</guid>
+
+					<description><![CDATA[En esta práctica añadimos WordPress con nginx y PHP-FPM al stack del módulo. Recordad trabajar siempre en vuestra rama y hacer commit al acabar cada paso.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">En esta práctica añadimos WordPress con nginx y PHP-FPM al stack del módulo.</p>
+
+
+
+<p class="wp-block-paragraph">Recordad trabajar siempre en vuestra rama y hacer commit al acabar cada paso.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>http://localhost:8080/practica-stack-docker/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Nuevo armario de comunicaciones en el aula</title>
+		<link>http://localhost:8080/nuevo-rack-aula/</link>
+					<comments>http://localhost:8080/nuevo-rack-aula/#respond</comments>
+		
+		<dc:creator><![CDATA[Profe de Redes]]></dc:creator>
+		<pubDate>Wed, 14 Oct 2026 08:15:00 +0000</pubDate>
+				<category><![CDATA[Noticias]]></category>
+		<category><![CDATA[Redes]]></category>
+		<guid isPermaLink="false">http://ciclo-asir.ejemplo/?p=103</guid>
+
+					<description><![CDATA[Ya está instalado el nuevo armario de 42U con dos conmutadores gestionables y un panel de parcheo. Lo usaremos en las prácticas de VLAN y de enrutamiento entre redes.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Ya está instalado el nuevo armario de 42U con dos conmutadores gestionables y un panel de parcheo.</p>
+
+
+
+<p class="wp-block-paragraph">Lo usaremos en las prácticas de VLAN y de enrutamiento entre redes.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>http://localhost:8080/nuevo-rack-aula/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Novedades</title>
+		<link>http://localhost:8080/hola-mundo/</link>
+					<comments>http://localhost:8080/hola-mundo/#comments</comments>
+		
+		<dc:creator><![CDATA[Victor]]></dc:creator>
+		<pubDate>Tue, 13 Oct 2026 14:04:39 +0000</pubDate>
+				<category><![CDATA[Novedades]]></category>
+		<guid isPermaLink="false">http://localhost:8080/?p=1</guid>
+
+					<description><![CDATA[Te damos la bienvenida a WordPress. Esta es tu primera entrada. Edítala o bórrala, ¡luego empieza a escribir!]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Te damos la bienvenida a WordPress. Esta es tu primera entrada. Edítala o bórrala, ¡luego empieza a escribir!</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>http://localhost:8080/hola-mundo/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Charla: contenedores en producción</title>
+		<link>http://localhost:8080/charla-devops/</link>
+					<comments>http://localhost:8080/charla-devops/#respond</comments>
+		
+		<dc:creator><![CDATA[Profe de Sistemas]]></dc:creator>
+		<pubDate>Thu, 08 Oct 2026 11:30:00 +0000</pubDate>
+				<category><![CDATA[Eventos]]></category>
+		<category><![CDATA[Docker]]></category>
+		<guid isPermaLink="false">http://ciclo-asir.ejemplo/?p=102</guid>
+
+					<description><![CDATA[Una administradora de sistemas de una empresa de hosting valenciana nos contará cómo despliegan servicios con contenedores. La charla será en el salón de actos y está abierta a los dos cursos del ciclo.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Una administradora de sistemas de una empresa de hosting valenciana nos contará cómo despliegan servicios con contenedores.</p>
+
+
+
+<p class="wp-block-paragraph">La charla será en el salón de actos y está abierta a los dos cursos del ciclo.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>http://localhost:8080/charla-devops/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Jornada de puertas abiertas del ciclo ASIR</title>
+		<link>http://localhost:8080/jornada-puertas-abiertas/</link>
+					<comments>http://localhost:8080/jornada-puertas-abiertas/#respond</comments>
+		
+		<dc:creator><![CDATA[Coordinación web]]></dc:creator>
+		<pubDate>Fri, 02 Oct 2026 09:00:00 +0000</pubDate>
+				<category><![CDATA[Eventos]]></category>
+		<category><![CDATA[Noticias]]></category>
+		<guid isPermaLink="false">http://ciclo-asir.ejemplo/?p=101</guid>
+
+					<description><![CDATA[El próximo jueves abrimos el aula técnica a las familias y al alumnado de bachillerato. Habrá demostraciones de redes, servidores y contenedores preparadas por el alumnado de segundo curso.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">El próximo jueves abrimos el aula técnica a las familias y al alumnado de bachillerato.</p>
+
+
+
+<p class="wp-block-paragraph">Habrá demostraciones de redes, servidores y contenedores preparadas por el alumnado de segundo curso.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>http://localhost:8080/jornada-puertas-abiertas/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>
